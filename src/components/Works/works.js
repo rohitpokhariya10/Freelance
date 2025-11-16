@@ -11,17 +11,17 @@ const projects = [
   {
     title: "Project 1",
     img: Portfolio1,
-    github: "https://github.com/rohitpokhariya10/PortfolioWebsite-RSP"
+    github: "https://github.com/Neeraj000003/IBM-CLOUD-Project"
   },
   {
     title: "Project 2",
     img: ResumeGenerator,
-    github: "https://github.com/rohitpokhariya10/resume-generator"
+    github: "#"
   },
   {
     title: "Project 3",
     img: Forcastify,
-    github: "https://github.com/rohitpokhariya10/Forcastify"
+    github: "#"
   },
  
 ];

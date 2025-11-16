@@ -92,15 +92,15 @@ const Contact = () => {
 
           {/* Social Links */}
           <div className="links">
-            <a href="https://linkedin.com/in/rohit-singh-pokhariya-24742a220" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/neeraj-mehra-021486258" target="_blank" rel="noopener noreferrer">
               <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" className="link" />
             </a>
-            <a href="https://github.com/rohitpokhariya10" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/Neeraj000003" target="_blank" rel="noopener noreferrer">
               <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" className="link" />
             </a>
-            <a href="https://www.instagram.com/rohitpokhariya07" target="_blank" rel="noopener noreferrer">
+            {/* <a href="https://www.instagram.com/rohitpokhariya07" target="_blank" rel="noopener noreferrer">
               <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" className="link" />
-            </a>
+            </a> */}
           </div>
         </form>
       </div>
